@@ -1,0 +1,35 @@
+
+import java.util.*;
+
+public class q27a {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.println("Enter rows and column:");
+        int rows = sc.nextInt();
+        int column = sc.nextInt();
+        int arr[][] = new int[rows][column];
+
+        System.out.println("Enter n value:");
+        int n = sc.nextInt();
+        int num = n;
+        for (int i = 0; i < rows; i++) {
+
+            for (int j = 0; j < column; j++) {
+                arr[i][j] = num;
+                if (num == n) {
+                    num = n * 10 + 1;
+                } else {
+                    num++;
+                }
+
+            }
+        }
+        System.out.println("output");
+        for (int i = 0; i < rows; i++) {
+            for (int j = 0; j < column; j++) {
+                System.out.print(arr[i][j] + " ");
+            }
+            System.out.println();
+        }
+    }
+}
